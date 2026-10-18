@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 模型权重 / checkpoint（大体积二进制，可复现，不入库）
+*.pt
+*.pth
+checkpoints*/
+
+# 训练日志与指标产物（可复现）
+*.log
+*.csv
+
+# 数据集（体积大）
+BACH/
+dataset_split/
+dataset_split_raw_random_split/
