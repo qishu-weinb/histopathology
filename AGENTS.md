@@ -10,9 +10,10 @@
 
 **本项目硬性约定**：
 
-- **数据泄漏**：`train_cv.py` 按患者 id 分组防泄漏；`train.py` 的 `dataset_split` 按 patch 随机划分，同一患者的 patch 可能同时进 train/val，讨论性能时必须提醒这一点。
+- **数据泄漏**：`train.py` / `train_cv.py` 都按来源（切片）id 分组（`extract_source_id` + `validate_source_grouping`，由 `--pid-scheme` 选字段）；但预切的 `dataset_split/test` 若是随机划分仍可能与 train 共享来源——`train.py` 的重叠检查会告警，出现告警必须处理。
 - **指标**：`metrics.csv` 的 val 是从 train 划出的子集，不是独立测试集，test 才是最终结论；类别不平衡（0/1 类约 8:3），准确率会骗人，要看 AUC / F1 / 混淆矩阵。
 - **训练约定**：能续训必须续训；训练日志永久保留、多文件隔离（每次实验独立日志文件，禁止覆盖、删除、合并）。
+- **训练前先问提交**：每次开始训练（`train.py` / `train_cv.py` / `evaluate_ensemble.py` 等会跑实验的脚本）之前，先停下问用户"当前改动要不要先 `git commit`"，得到确认后再开始训练；不要未经询问自动提交。
 - **硬件**：RTX 4060 显存有限。
 
 ## Agent skills
