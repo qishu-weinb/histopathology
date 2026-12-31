@@ -1,0 +1,546 @@
+{
+  "schema": "exp053-breakhis-audit-v1",
+  "timestamp": "2026-12-23 11:59:28",
+  "breakhis_root": "G:\\light_net\\Breakhis",
+  "elapsed_sec": 68.4,
+  "raw_stats": {
+    "n_images": 7909,
+    "n_patients": 81,
+    "n_benign_patients": 24,
+    "n_malignant_patients": 57,
+    "n_benign_images": 2480,
+    "n_malignant_images": 5429,
+    "by_magnification": {
+      "40": 1995,
+      "100": 2081,
+      "200": 2013,
+      "400": 1820
+    },
+    "by_subtype": {
+      "B_A": 444,
+      "B_F": 1014,
+      "B_PT": 453,
+      "B_TA": 569,
+      "M_DC": 3451,
+      "M_LC": 626,
+      "M_MC": 792,
+      "M_PC": 560
+    }
+  },
+  "n_file_duplicate_groups": 0,
+  "n_file_duplicate_extra_images": 0,
+  "n_pixel_duplicate_groups": 125,
+  "n_pixel_duplicate_extra_images": 125,
+  "multi_subtype_patients": {
+    "14-13412": [
+      "M_DC",
+      "M_LC"
+    ]
+  },
+  "label_conflict_patients": {},
+  "pixel_duplicate_groups_sample": [
+    {
+      "pixel_sha256": "008398d72570aa0b",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/40X/SOB_M_DC-14-13412-40-031.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/40X/SOB_M_LC-14-13412-40-031.png"
+      ]
+    },
+    {
+      "pixel_sha256": "08ec9e20a8fc539d",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/100X/SOB_M_DC-14-13412-100-021.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/100X/SOB_M_LC-14-13412-100-021.png"
+      ]
+    },
+    {
+      "pixel_sha256": "09e034ae79e2aad4",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/200X/SOB_M_DC-14-13412-200-004.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/200X/SOB_M_LC-14-13412-200-004.png"
+      ]
+    },
+    {
+      "pixel_sha256": "0b099edea4d67cfd",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/40X/SOB_M_DC-14-13412-40-013.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/40X/SOB_M_LC-14-13412-40-013.png"
+      ]
+    },
+    {
+      "pixel_sha256": "0d4d7781c7561155",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/400X/SOB_M_DC-14-13412-400-001.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/400X/SOB_M_LC-14-13412-400-001.png"
+      ]
+    },
+    {
+      "pixel_sha256": "0d87e92081cc54e3",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/40X/SOB_M_DC-14-13412-40-028.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/40X/SOB_M_LC-14-13412-40-028.png"
+      ]
+    },
+    {
+      "pixel_sha256": "0e5d6981765a1883",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/40X/SOB_M_DC-14-13412-40-022.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/40X/SOB_M_LC-14-13412-40-022.png"
+      ]
+    },
+    {
+      "pixel_sha256": "0f8b8520a2e72eec",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/200X/SOB_M_DC-14-13412-200-003.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/200X/SOB_M_LC-14-13412-200-003.png"
+      ]
+    },
+    {
+      "pixel_sha256": "0ff6ec69a822d414",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/200X/SOB_M_DC-14-13412-200-019.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/200X/SOB_M_LC-14-13412-200-018.png"
+      ]
+    },
+    {
+      "pixel_sha256": "1092bcbe126fb8d1",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/200X/SOB_M_DC-14-13412-200-026.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/200X/SOB_M_LC-14-13412-200-025.png"
+      ]
+    },
+    {
+      "pixel_sha256": "11e4080a5df9a62e",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/400X/SOB_M_DC-14-13412-400-023.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/400X/SOB_M_LC-14-13412-400-022.png"
+      ]
+    },
+    {
+      "pixel_sha256": "128fa76aa2a0b345",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/400X/SOB_M_DC-14-13412-400-012.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/400X/SOB_M_LC-14-13412-400-012.png"
+      ]
+    },
+    {
+      "pixel_sha256": "129bf6da148cdd59",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/200X/SOB_M_DC-14-13412-200-012.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/200X/SOB_M_LC-14-13412-200-011.png"
+      ]
+    },
+    {
+      "pixel_sha256": "16453f4e09c27495",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/400X/SOB_M_DC-14-13412-400-017.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/400X/SOB_M_LC-14-13412-400-016.png"
+      ]
+    },
+    {
+      "pixel_sha256": "1724b8c8fa7d82c1",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/400X/SOB_M_DC-14-13412-400-022.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/400X/SOB_M_LC-14-13412-400-021.png"
+      ]
+    },
+    {
+      "pixel_sha256": "1a9cea45de1e4adf",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/100X/SOB_M_DC-14-13412-100-005.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/100X/SOB_M_LC-14-13412-100-005.png"
+      ]
+    },
+    {
+      "pixel_sha256": "1c49c699883b7863",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/40X/SOB_M_DC-14-13412-40-009.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/40X/SOB_M_LC-14-13412-40-009.png"
+      ]
+    },
+    {
+      "pixel_sha256": "1ca4c82d350d2c98",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/200X/SOB_M_DC-14-13412-200-007.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/200X/SOB_M_LC-14-13412-200-007.png"
+      ]
+    },
+    {
+      "pixel_sha256": "2121c7e3001aa8f8",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/200X/SOB_M_DC-14-13412-200-013.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/200X/SOB_M_LC-14-13412-200-012.png"
+      ]
+    },
+    {
+      "pixel_sha256": "238c30f90acd0d3b",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/100X/SOB_M_DC-14-13412-100-001.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/100X/SOB_M_LC-14-13412-100-001.png"
+      ]
+    },
+    {
+      "pixel_sha256": "254c1baa572f069a",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/100X/SOB_M_DC-14-13412-100-008.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/100X/SOB_M_LC-14-13412-100-008.png"
+      ]
+    },
+    {
+      "pixel_sha256": "298f10a0f1a654c8",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/40X/SOB_M_DC-14-13412-40-032.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/40X/SOB_M_LC-14-13412-40-032.png"
+      ]
+    },
+    {
+      "pixel_sha256": "2bf73c4780563cd4",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/200X/SOB_M_DC-14-13412-200-021.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/200X/SOB_M_LC-14-13412-200-020.png"
+      ]
+    },
+    {
+      "pixel_sha256": "2cd8f803f186bbc9",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/400X/SOB_M_DC-14-13412-400-025.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/400X/SOB_M_LC-14-13412-400-024.png"
+      ]
+    },
+    {
+      "pixel_sha256": "3136c4ed820a0a3b",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/400X/SOB_M_DC-14-13412-400-016.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/400X/SOB_M_LC-14-13412-400-015.png"
+      ]
+    },
+    {
+      "pixel_sha256": "372c4dc88bbcfe32",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/200X/SOB_M_DC-14-13412-200-028.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/200X/SOB_M_LC-14-13412-200-027.png"
+      ]
+    },
+    {
+      "pixel_sha256": "38f3a9e29516a448",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/400X/SOB_M_DC-14-13412-400-003.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/400X/SOB_M_LC-14-13412-400-003.png"
+      ]
+    },
+    {
+      "pixel_sha256": "39b3d63a24fa3abe",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/100X/SOB_M_DC-14-13412-100-013.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/100X/SOB_M_LC-14-13412-100-013.png"
+      ]
+    },
+    {
+      "pixel_sha256": "3a54bf0b08746cdf",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/40X/SOB_M_DC-14-13412-40-027.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/40X/SOB_M_LC-14-13412-40-027.png"
+      ]
+    },
+    {
+      "pixel_sha256": "3aabf1452635c5c2",
+      "count": 2,
+      "patients": [
+        "14-13412"
+      ],
+      "subtypes": [
+        "M_DC",
+        "M_LC"
+      ],
+      "files": [
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/ductal_carcinoma/SOB_M_DC_14-13412/400X/SOB_M_DC-14-13412-400-021.png",
+        "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/SOB/lobular_carcinoma/SOB_M_LC_14-13412/400X/SOB_M_LC-14-13412-400-020.png"
+      ]
+    }
+  ],
+  "clean_primary_stats": {
+    "n_images": 7661,
+    "n_patients": 80,
+    "n_benign_patients": 24,
+    "n_malignant_patients": 56,
+    "n_benign_images": 2480,
+    "n_malignant_images": 5181,
+    "by_magnification": {
+      "40": 1929,
+      "100": 2015,
+      "200": 1949,
+      "400": 1768
+    },
+    "by_subtype": {
+      "B_A": 444,
+      "B_F": 1014,
+      "B_PT": 453,
+      "B_TA": 569,
+      "M_DC": 3328,
+      "M_LC": 501,
+      "M_MC": 792,
+      "M_PC": 560
+    }
+  },
+  "clean_dedup_all_patients_stats": {
+    "n_images": 7784,
+    "n_patients": 81,
+    "n_benign_patients": 24,
+    "n_malignant_patients": 57,
+    "n_benign_images": 2480,
+    "n_malignant_images": 5304,
+    "by_magnification": {
+      "40": 1961,
+      "100": 2048,
+      "200": 1981,
+      "400": 1794
+    },
+    "by_subtype": {
+      "B_A": 444,
+      "B_F": 1014,
+      "B_PT": 453,
+      "B_TA": 569,
+      "M_DC": 3451,
+      "M_LC": 501,
+      "M_MC": 792,
+      "M_PC": 560
+    }
+  },
+  "n_excluded_from_primary": 248,
+  "excluded_reason_counts": {
+    "multi_subtype_or_conflict_patient": 246,
+    "pixel_duplicate": 2
+  }
+}

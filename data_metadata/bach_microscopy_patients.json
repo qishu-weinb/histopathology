@@ -1,0 +1,2413 @@
+{
+  "schema_version": 1,
+  "source": {
+    "official_page": "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+    "dropbox_directory": "https://www.dropbox.com/sh/sc7yg21bcs3wr0z/AACiavY0BQPF6GYna9Fkjzola?dl=0",
+    "workbook": "ICIAR2018_BACH_dataset_micro_patient.xlsx",
+    "workbook_sha256": "aa0ce93da356dde45128dc3fc87f670a94e224b42cd70947a9adc95a662b6fb8",
+    "worksheet": "Sheet1",
+    "retrieved_on": "2026-10-22"
+  },
+  "images": [
+    {
+      "file": "b001.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C2"
+    },
+    {
+      "file": "b002.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C3"
+    },
+    {
+      "file": "b003.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C4"
+    },
+    {
+      "file": "b004.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C5"
+    },
+    {
+      "file": "b005.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C6"
+    },
+    {
+      "file": "b006.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C7"
+    },
+    {
+      "file": "b007.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C8"
+    },
+    {
+      "file": "b008.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C9"
+    },
+    {
+      "file": "b009.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C10"
+    },
+    {
+      "file": "b010.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C11"
+    },
+    {
+      "file": "b011.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C12"
+    },
+    {
+      "file": "b012.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C13"
+    },
+    {
+      "file": "b013.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C14"
+    },
+    {
+      "file": "b014.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C15"
+    },
+    {
+      "file": "b015.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C16"
+    },
+    {
+      "file": "b016.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C17"
+    },
+    {
+      "file": "b017.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C18"
+    },
+    {
+      "file": "b018.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C19"
+    },
+    {
+      "file": "b019.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C20"
+    },
+    {
+      "file": "b020.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C21"
+    },
+    {
+      "file": "b021.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C22"
+    },
+    {
+      "file": "b022.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C23"
+    },
+    {
+      "file": "b023.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C24"
+    },
+    {
+      "file": "b024.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C25"
+    },
+    {
+      "file": "b025.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C26"
+    },
+    {
+      "file": "b026.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C27"
+    },
+    {
+      "file": "b027.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C28"
+    },
+    {
+      "file": "b028.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C29"
+    },
+    {
+      "file": "b029.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C30"
+    },
+    {
+      "file": "b030.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C31"
+    },
+    {
+      "file": "b031.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C32"
+    },
+    {
+      "file": "b032.tif",
+      "class": "Benign",
+      "patient_id": "11",
+      "source_cell": "C33"
+    },
+    {
+      "file": "b033.tif",
+      "class": "Benign",
+      "patient_id": "11",
+      "source_cell": "C34"
+    },
+    {
+      "file": "b034.tif",
+      "class": "Benign",
+      "patient_id": "11",
+      "source_cell": "C35"
+    },
+    {
+      "file": "b035.tif",
+      "class": "Benign",
+      "patient_id": "11",
+      "source_cell": "C36"
+    },
+    {
+      "file": "b036.tif",
+      "class": "Benign",
+      "patient_id": "12",
+      "source_cell": "C37"
+    },
+    {
+      "file": "b037.tif",
+      "class": "Benign",
+      "patient_id": "12",
+      "source_cell": "C38"
+    },
+    {
+      "file": "b038.tif",
+      "class": "Benign",
+      "patient_id": "12",
+      "source_cell": "C39"
+    },
+    {
+      "file": "b039.tif",
+      "class": "Benign",
+      "patient_id": "13",
+      "source_cell": "C40"
+    },
+    {
+      "file": "b040.tif",
+      "class": "Benign",
+      "patient_id": "13",
+      "source_cell": "C41"
+    },
+    {
+      "file": "b041.tif",
+      "class": "Benign",
+      "patient_id": "15",
+      "source_cell": "C42"
+    },
+    {
+      "file": "b042.tif",
+      "class": "Benign",
+      "patient_id": "16",
+      "source_cell": "C43"
+    },
+    {
+      "file": "b043.tif",
+      "class": "Benign",
+      "patient_id": "16",
+      "source_cell": "C44"
+    },
+    {
+      "file": "b044.tif",
+      "class": "Benign",
+      "patient_id": "16",
+      "source_cell": "C45"
+    },
+    {
+      "file": "b045.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C46"
+    },
+    {
+      "file": "b046.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C47"
+    },
+    {
+      "file": "b047.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C48"
+    },
+    {
+      "file": "b048.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C49"
+    },
+    {
+      "file": "b049.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C50"
+    },
+    {
+      "file": "b050.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C51"
+    },
+    {
+      "file": "b051.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C52"
+    },
+    {
+      "file": "b052.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C53"
+    },
+    {
+      "file": "b053.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C54"
+    },
+    {
+      "file": "b054.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C55"
+    },
+    {
+      "file": "b055.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C56"
+    },
+    {
+      "file": "b056.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C57"
+    },
+    {
+      "file": "b057.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C58"
+    },
+    {
+      "file": "b058.tif",
+      "class": "Benign",
+      "patient_id": "17",
+      "source_cell": "C59"
+    },
+    {
+      "file": "b059.tif",
+      "class": "Benign",
+      "patient_id": "18",
+      "source_cell": "C60"
+    },
+    {
+      "file": "b060.tif",
+      "class": "Benign",
+      "patient_id": "19",
+      "source_cell": "C61"
+    },
+    {
+      "file": "b061.tif",
+      "class": "Benign",
+      "patient_id": "20",
+      "source_cell": "C62"
+    },
+    {
+      "file": "b062.tif",
+      "class": "Benign",
+      "patient_id": "20",
+      "source_cell": "C63"
+    },
+    {
+      "file": "b063.tif",
+      "class": "Benign",
+      "patient_id": "20",
+      "source_cell": "C64"
+    },
+    {
+      "file": "b064.tif",
+      "class": "Benign",
+      "patient_id": "21",
+      "source_cell": "C65"
+    },
+    {
+      "file": "b065.tif",
+      "class": "Benign",
+      "patient_id": "21",
+      "source_cell": "C66"
+    },
+    {
+      "file": "b066.tif",
+      "class": "Benign",
+      "patient_id": "21",
+      "source_cell": "C67"
+    },
+    {
+      "file": "b067.tif",
+      "class": "Benign",
+      "patient_id": "21",
+      "source_cell": "C68"
+    },
+    {
+      "file": "b068.tif",
+      "class": "Benign",
+      "patient_id": "21",
+      "source_cell": "C69"
+    },
+    {
+      "file": "b069.tif",
+      "class": "Benign",
+      "patient_id": "21",
+      "source_cell": "C70"
+    },
+    {
+      "file": "b070.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C71"
+    },
+    {
+      "file": "b071.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C72"
+    },
+    {
+      "file": "b072.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C73"
+    },
+    {
+      "file": "b073.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C74"
+    },
+    {
+      "file": "b074.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C75"
+    },
+    {
+      "file": "b075.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C76"
+    },
+    {
+      "file": "b076.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C77"
+    },
+    {
+      "file": "b077.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C78"
+    },
+    {
+      "file": "b078.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C79"
+    },
+    {
+      "file": "b079.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C80"
+    },
+    {
+      "file": "b080.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C81"
+    },
+    {
+      "file": "b081.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C82"
+    },
+    {
+      "file": "b082.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C83"
+    },
+    {
+      "file": "b083.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C84"
+    },
+    {
+      "file": "b084.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C85"
+    },
+    {
+      "file": "b085.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C86"
+    },
+    {
+      "file": "b086.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C87"
+    },
+    {
+      "file": "b087.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C88"
+    },
+    {
+      "file": "b088.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C89"
+    },
+    {
+      "file": "b089.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C90"
+    },
+    {
+      "file": "b090.tif",
+      "class": "Benign",
+      "patient_id": "14",
+      "source_cell": "C91"
+    },
+    {
+      "file": "b091.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C92"
+    },
+    {
+      "file": "b092.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C93"
+    },
+    {
+      "file": "b093.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C94"
+    },
+    {
+      "file": "b094.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C95"
+    },
+    {
+      "file": "b095.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C96"
+    },
+    {
+      "file": "b096.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C97"
+    },
+    {
+      "file": "b097.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C98"
+    },
+    {
+      "file": "b098.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C99"
+    },
+    {
+      "file": "b099.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C100"
+    },
+    {
+      "file": "b100.tif",
+      "class": "Benign",
+      "patient_id": null,
+      "source_cell": "C101"
+    },
+    {
+      "file": "is001.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G2"
+    },
+    {
+      "file": "is002.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G3"
+    },
+    {
+      "file": "is003.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G4"
+    },
+    {
+      "file": "is004.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G5"
+    },
+    {
+      "file": "is005.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G6"
+    },
+    {
+      "file": "is006.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G7"
+    },
+    {
+      "file": "is007.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G8"
+    },
+    {
+      "file": "is008.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G9"
+    },
+    {
+      "file": "is009.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G10"
+    },
+    {
+      "file": "is010.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G11"
+    },
+    {
+      "file": "is011.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G12"
+    },
+    {
+      "file": "is012.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G13"
+    },
+    {
+      "file": "is013.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G14"
+    },
+    {
+      "file": "is014.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G15"
+    },
+    {
+      "file": "is015.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G16"
+    },
+    {
+      "file": "is016.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G17"
+    },
+    {
+      "file": "is017.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G18"
+    },
+    {
+      "file": "is018.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G19"
+    },
+    {
+      "file": "is019.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G20"
+    },
+    {
+      "file": "is020.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G21"
+    },
+    {
+      "file": "is021.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G22"
+    },
+    {
+      "file": "is022.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G23"
+    },
+    {
+      "file": "is023.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G24"
+    },
+    {
+      "file": "is024.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G25"
+    },
+    {
+      "file": "is025.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G26"
+    },
+    {
+      "file": "is026.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G27"
+    },
+    {
+      "file": "is027.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G28"
+    },
+    {
+      "file": "is028.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G29"
+    },
+    {
+      "file": "is029.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G30"
+    },
+    {
+      "file": "is030.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G31"
+    },
+    {
+      "file": "is031.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G32"
+    },
+    {
+      "file": "is032.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G33"
+    },
+    {
+      "file": "is033.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G34"
+    },
+    {
+      "file": "is034.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G35"
+    },
+    {
+      "file": "is035.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G36"
+    },
+    {
+      "file": "is036.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G37"
+    },
+    {
+      "file": "is037.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G38"
+    },
+    {
+      "file": "is038.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G39"
+    },
+    {
+      "file": "is039.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G40"
+    },
+    {
+      "file": "is040.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G41"
+    },
+    {
+      "file": "is041.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G42"
+    },
+    {
+      "file": "is042.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G43"
+    },
+    {
+      "file": "is043.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G44"
+    },
+    {
+      "file": "is044.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G45"
+    },
+    {
+      "file": "is045.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G46"
+    },
+    {
+      "file": "is046.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G47"
+    },
+    {
+      "file": "is047.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G48"
+    },
+    {
+      "file": "is048.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G49"
+    },
+    {
+      "file": "is049.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G50"
+    },
+    {
+      "file": "is050.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G51"
+    },
+    {
+      "file": "is051.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G52"
+    },
+    {
+      "file": "is052.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G53"
+    },
+    {
+      "file": "is053.tif",
+      "class": "InSitu",
+      "patient_id": "23",
+      "source_cell": "G54"
+    },
+    {
+      "file": "is054.tif",
+      "class": "InSitu",
+      "patient_id": "25",
+      "source_cell": "G55"
+    },
+    {
+      "file": "is055.tif",
+      "class": "InSitu",
+      "patient_id": "26",
+      "source_cell": "G56"
+    },
+    {
+      "file": "is056.tif",
+      "class": "InSitu",
+      "patient_id": "22",
+      "source_cell": "G57"
+    },
+    {
+      "file": "is057.tif",
+      "class": "InSitu",
+      "patient_id": "24",
+      "source_cell": "G58"
+    },
+    {
+      "file": "is058.tif",
+      "class": "InSitu",
+      "patient_id": "14",
+      "source_cell": "G59"
+    },
+    {
+      "file": "is059.tif",
+      "class": "InSitu",
+      "patient_id": "14",
+      "source_cell": "G60"
+    },
+    {
+      "file": "is060.tif",
+      "class": "InSitu",
+      "patient_id": "14",
+      "source_cell": "G61"
+    },
+    {
+      "file": "is061.tif",
+      "class": "InSitu",
+      "patient_id": "14",
+      "source_cell": "G62"
+    },
+    {
+      "file": "is062.tif",
+      "class": "InSitu",
+      "patient_id": "14",
+      "source_cell": "G63"
+    },
+    {
+      "file": "is063.tif",
+      "class": "InSitu",
+      "patient_id": "14",
+      "source_cell": "G64"
+    },
+    {
+      "file": "is064.tif",
+      "class": "InSitu",
+      "patient_id": "14",
+      "source_cell": "G65"
+    },
+    {
+      "file": "is065.tif",
+      "class": "InSitu",
+      "patient_id": "14",
+      "source_cell": "G66"
+    },
+    {
+      "file": "is066.tif",
+      "class": "InSitu",
+      "patient_id": "14",
+      "source_cell": "G67"
+    },
+    {
+      "file": "is067.tif",
+      "class": "InSitu",
+      "patient_id": "14",
+      "source_cell": "G68"
+    },
+    {
+      "file": "is068.tif",
+      "class": "InSitu",
+      "patient_id": "14",
+      "source_cell": "G69"
+    },
+    {
+      "file": "is069.tif",
+      "class": "InSitu",
+      "patient_id": "14",
+      "source_cell": "G70"
+    },
+    {
+      "file": "is070.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G71"
+    },
+    {
+      "file": "is071.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G72"
+    },
+    {
+      "file": "is072.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G73"
+    },
+    {
+      "file": "is073.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G74"
+    },
+    {
+      "file": "is074.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G75"
+    },
+    {
+      "file": "is075.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G76"
+    },
+    {
+      "file": "is076.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G77"
+    },
+    {
+      "file": "is077.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G78"
+    },
+    {
+      "file": "is078.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G79"
+    },
+    {
+      "file": "is079.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G80"
+    },
+    {
+      "file": "is080.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G81"
+    },
+    {
+      "file": "is081.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G82"
+    },
+    {
+      "file": "is082.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G83"
+    },
+    {
+      "file": "is083.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G84"
+    },
+    {
+      "file": "is084.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G85"
+    },
+    {
+      "file": "is085.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G86"
+    },
+    {
+      "file": "is086.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G87"
+    },
+    {
+      "file": "is087.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G88"
+    },
+    {
+      "file": "is088.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G89"
+    },
+    {
+      "file": "is089.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G90"
+    },
+    {
+      "file": "is090.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G91"
+    },
+    {
+      "file": "is091.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G92"
+    },
+    {
+      "file": "is092.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G93"
+    },
+    {
+      "file": "is093.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G94"
+    },
+    {
+      "file": "is094.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G95"
+    },
+    {
+      "file": "is095.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G96"
+    },
+    {
+      "file": "is096.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G97"
+    },
+    {
+      "file": "is097.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G98"
+    },
+    {
+      "file": "is098.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G99"
+    },
+    {
+      "file": "is099.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G100"
+    },
+    {
+      "file": "is100.tif",
+      "class": "InSitu",
+      "patient_id": null,
+      "source_cell": "G101"
+    },
+    {
+      "file": "iv001.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K2"
+    },
+    {
+      "file": "iv002.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K3"
+    },
+    {
+      "file": "iv003.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K4"
+    },
+    {
+      "file": "iv004.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K5"
+    },
+    {
+      "file": "iv005.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K6"
+    },
+    {
+      "file": "iv006.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K7"
+    },
+    {
+      "file": "iv007.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K8"
+    },
+    {
+      "file": "iv008.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K9"
+    },
+    {
+      "file": "iv009.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K10"
+    },
+    {
+      "file": "iv010.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K11"
+    },
+    {
+      "file": "iv011.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K12"
+    },
+    {
+      "file": "iv012.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K13"
+    },
+    {
+      "file": "iv013.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K14"
+    },
+    {
+      "file": "iv014.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K15"
+    },
+    {
+      "file": "iv015.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K16"
+    },
+    {
+      "file": "iv016.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K17"
+    },
+    {
+      "file": "iv017.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K18"
+    },
+    {
+      "file": "iv018.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K19"
+    },
+    {
+      "file": "iv019.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K20"
+    },
+    {
+      "file": "iv020.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K21"
+    },
+    {
+      "file": "iv021.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K22"
+    },
+    {
+      "file": "iv022.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K23"
+    },
+    {
+      "file": "iv023.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K24"
+    },
+    {
+      "file": "iv024.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K25"
+    },
+    {
+      "file": "iv025.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K26"
+    },
+    {
+      "file": "iv026.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K27"
+    },
+    {
+      "file": "iv027.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K28"
+    },
+    {
+      "file": "iv028.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K29"
+    },
+    {
+      "file": "iv029.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K30"
+    },
+    {
+      "file": "iv030.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K31"
+    },
+    {
+      "file": "iv031.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K32"
+    },
+    {
+      "file": "iv032.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K33"
+    },
+    {
+      "file": "iv033.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K34"
+    },
+    {
+      "file": "iv034.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K35"
+    },
+    {
+      "file": "iv035.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K36"
+    },
+    {
+      "file": "iv036.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K37"
+    },
+    {
+      "file": "iv037.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K38"
+    },
+    {
+      "file": "iv038.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K39"
+    },
+    {
+      "file": "iv039.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K40"
+    },
+    {
+      "file": "iv040.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K41"
+    },
+    {
+      "file": "iv041.tif",
+      "class": "Invasive",
+      "patient_id": "27",
+      "source_cell": "K42"
+    },
+    {
+      "file": "iv042.tif",
+      "class": "Invasive",
+      "patient_id": "27",
+      "source_cell": "K43"
+    },
+    {
+      "file": "iv043.tif",
+      "class": "Invasive",
+      "patient_id": "28",
+      "source_cell": "K44"
+    },
+    {
+      "file": "iv044.tif",
+      "class": "Invasive",
+      "patient_id": "28",
+      "source_cell": "K45"
+    },
+    {
+      "file": "iv045.tif",
+      "class": "Invasive",
+      "patient_id": "29",
+      "source_cell": "K46"
+    },
+    {
+      "file": "iv046.tif",
+      "class": "Invasive",
+      "patient_id": "25",
+      "source_cell": "K47"
+    },
+    {
+      "file": "iv047.tif",
+      "class": "Invasive",
+      "patient_id": "26",
+      "source_cell": "K48"
+    },
+    {
+      "file": "iv048.tif",
+      "class": "Invasive",
+      "patient_id": "30",
+      "source_cell": "K49"
+    },
+    {
+      "file": "iv049.tif",
+      "class": "Invasive",
+      "patient_id": "30",
+      "source_cell": "K50"
+    },
+    {
+      "file": "iv050.tif",
+      "class": "Invasive",
+      "patient_id": "31",
+      "source_cell": "K51"
+    },
+    {
+      "file": "iv051.tif",
+      "class": "Invasive",
+      "patient_id": "31",
+      "source_cell": "K52"
+    },
+    {
+      "file": "iv052.tif",
+      "class": "Invasive",
+      "patient_id": "31",
+      "source_cell": "K53"
+    },
+    {
+      "file": "iv053.tif",
+      "class": "Invasive",
+      "patient_id": "31",
+      "source_cell": "K54"
+    },
+    {
+      "file": "iv054.tif",
+      "class": "Invasive",
+      "patient_id": "32",
+      "source_cell": "K55"
+    },
+    {
+      "file": "iv055.tif",
+      "class": "Invasive",
+      "patient_id": "32",
+      "source_cell": "K56"
+    },
+    {
+      "file": "iv056.tif",
+      "class": "Invasive",
+      "patient_id": "33",
+      "source_cell": "K57"
+    },
+    {
+      "file": "iv057.tif",
+      "class": "Invasive",
+      "patient_id": "33",
+      "source_cell": "K58"
+    },
+    {
+      "file": "iv058.tif",
+      "class": "Invasive",
+      "patient_id": "22",
+      "source_cell": "K59"
+    },
+    {
+      "file": "iv059.tif",
+      "class": "Invasive",
+      "patient_id": "19",
+      "source_cell": "K60"
+    },
+    {
+      "file": "iv060.tif",
+      "class": "Invasive",
+      "patient_id": "19",
+      "source_cell": "K61"
+    },
+    {
+      "file": "iv061.tif",
+      "class": "Invasive",
+      "patient_id": "34",
+      "source_cell": "K62"
+    },
+    {
+      "file": "iv062.tif",
+      "class": "Invasive",
+      "patient_id": "34",
+      "source_cell": "K63"
+    },
+    {
+      "file": "iv063.tif",
+      "class": "Invasive",
+      "patient_id": "35",
+      "source_cell": "K64"
+    },
+    {
+      "file": "iv064.tif",
+      "class": "Invasive",
+      "patient_id": "36",
+      "source_cell": "K65"
+    },
+    {
+      "file": "iv065.tif",
+      "class": "Invasive",
+      "patient_id": "37",
+      "source_cell": "K66"
+    },
+    {
+      "file": "iv066.tif",
+      "class": "Invasive",
+      "patient_id": "37",
+      "source_cell": "K67"
+    },
+    {
+      "file": "iv067.tif",
+      "class": "Invasive",
+      "patient_id": "38",
+      "source_cell": "K68"
+    },
+    {
+      "file": "iv068.tif",
+      "class": "Invasive",
+      "patient_id": "38",
+      "source_cell": "K69"
+    },
+    {
+      "file": "iv069.tif",
+      "class": "Invasive",
+      "patient_id": "39",
+      "source_cell": "K70"
+    },
+    {
+      "file": "iv070.tif",
+      "class": "Invasive",
+      "patient_id": "39",
+      "source_cell": "K71"
+    },
+    {
+      "file": "iv071.tif",
+      "class": "Invasive",
+      "patient_id": "14",
+      "source_cell": "K72"
+    },
+    {
+      "file": "iv072.tif",
+      "class": "Invasive",
+      "patient_id": "14",
+      "source_cell": "K73"
+    },
+    {
+      "file": "iv073.tif",
+      "class": "Invasive",
+      "patient_id": "14",
+      "source_cell": "K74"
+    },
+    {
+      "file": "iv074.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K75"
+    },
+    {
+      "file": "iv075.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K76"
+    },
+    {
+      "file": "iv076.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K77"
+    },
+    {
+      "file": "iv077.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K78"
+    },
+    {
+      "file": "iv078.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K79"
+    },
+    {
+      "file": "iv079.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K80"
+    },
+    {
+      "file": "iv080.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K81"
+    },
+    {
+      "file": "iv081.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K82"
+    },
+    {
+      "file": "iv082.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K83"
+    },
+    {
+      "file": "iv083.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K84"
+    },
+    {
+      "file": "iv084.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K85"
+    },
+    {
+      "file": "iv085.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K86"
+    },
+    {
+      "file": "iv086.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K87"
+    },
+    {
+      "file": "iv087.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K88"
+    },
+    {
+      "file": "iv088.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K89"
+    },
+    {
+      "file": "iv089.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K90"
+    },
+    {
+      "file": "iv090.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K91"
+    },
+    {
+      "file": "iv091.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K92"
+    },
+    {
+      "file": "iv092.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K93"
+    },
+    {
+      "file": "iv093.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K94"
+    },
+    {
+      "file": "iv094.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K95"
+    },
+    {
+      "file": "iv095.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K96"
+    },
+    {
+      "file": "iv096.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K97"
+    },
+    {
+      "file": "iv097.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K98"
+    },
+    {
+      "file": "iv098.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K99"
+    },
+    {
+      "file": "iv099.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K100"
+    },
+    {
+      "file": "iv100.tif",
+      "class": "Invasive",
+      "patient_id": null,
+      "source_cell": "K101"
+    },
+    {
+      "file": "n001.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O2"
+    },
+    {
+      "file": "n002.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O3"
+    },
+    {
+      "file": "n003.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O4"
+    },
+    {
+      "file": "n004.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O5"
+    },
+    {
+      "file": "n005.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O6"
+    },
+    {
+      "file": "n006.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O7"
+    },
+    {
+      "file": "n007.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O8"
+    },
+    {
+      "file": "n008.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O9"
+    },
+    {
+      "file": "n009.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O10"
+    },
+    {
+      "file": "n010.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O11"
+    },
+    {
+      "file": "n011.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O12"
+    },
+    {
+      "file": "n012.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O13"
+    },
+    {
+      "file": "n013.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O14"
+    },
+    {
+      "file": "n014.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O15"
+    },
+    {
+      "file": "n015.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O16"
+    },
+    {
+      "file": "n016.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O17"
+    },
+    {
+      "file": "n017.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O18"
+    },
+    {
+      "file": "n018.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O19"
+    },
+    {
+      "file": "n019.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O20"
+    },
+    {
+      "file": "n020.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O21"
+    },
+    {
+      "file": "n021.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O22"
+    },
+    {
+      "file": "n022.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O23"
+    },
+    {
+      "file": "n023.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O24"
+    },
+    {
+      "file": "n024.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O25"
+    },
+    {
+      "file": "n025.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O26"
+    },
+    {
+      "file": "n026.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O27"
+    },
+    {
+      "file": "n027.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O28"
+    },
+    {
+      "file": "n028.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O29"
+    },
+    {
+      "file": "n029.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O30"
+    },
+    {
+      "file": "n030.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O31"
+    },
+    {
+      "file": "n031.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O32"
+    },
+    {
+      "file": "n032.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O33"
+    },
+    {
+      "file": "n033.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O34"
+    },
+    {
+      "file": "n034.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O35"
+    },
+    {
+      "file": "n035.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O36"
+    },
+    {
+      "file": "n036.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O37"
+    },
+    {
+      "file": "n037.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O38"
+    },
+    {
+      "file": "n038.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O39"
+    },
+    {
+      "file": "n039.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O40"
+    },
+    {
+      "file": "n040.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O41"
+    },
+    {
+      "file": "n041.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O42"
+    },
+    {
+      "file": "n042.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O43"
+    },
+    {
+      "file": "n043.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O44"
+    },
+    {
+      "file": "n044.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O45"
+    },
+    {
+      "file": "n045.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O46"
+    },
+    {
+      "file": "n046.tif",
+      "class": "Normal",
+      "patient_id": "16",
+      "source_cell": "O47"
+    },
+    {
+      "file": "n047.tif",
+      "class": "Normal",
+      "patient_id": "16",
+      "source_cell": "O48"
+    },
+    {
+      "file": "n048.tif",
+      "class": "Normal",
+      "patient_id": "16",
+      "source_cell": "O49"
+    },
+    {
+      "file": "n049.tif",
+      "class": "Normal",
+      "patient_id": "16",
+      "source_cell": "O50"
+    },
+    {
+      "file": "n050.tif",
+      "class": "Normal",
+      "patient_id": "16",
+      "source_cell": "O51"
+    },
+    {
+      "file": "n051.tif",
+      "class": "Normal",
+      "patient_id": "16",
+      "source_cell": "O52"
+    },
+    {
+      "file": "n052.tif",
+      "class": "Normal",
+      "patient_id": "17",
+      "source_cell": "O53"
+    },
+    {
+      "file": "n053.tif",
+      "class": "Normal",
+      "patient_id": "17",
+      "source_cell": "O54"
+    },
+    {
+      "file": "n054.tif",
+      "class": "Normal",
+      "patient_id": "17",
+      "source_cell": "O55"
+    },
+    {
+      "file": "n055.tif",
+      "class": "Normal",
+      "patient_id": "17",
+      "source_cell": "O56"
+    },
+    {
+      "file": "n056.tif",
+      "class": "Normal",
+      "patient_id": "18",
+      "source_cell": "O57"
+    },
+    {
+      "file": "n057.tif",
+      "class": "Normal",
+      "patient_id": "18",
+      "source_cell": "O58"
+    },
+    {
+      "file": "n058.tif",
+      "class": "Normal",
+      "patient_id": "18",
+      "source_cell": "O59"
+    },
+    {
+      "file": "n059.tif",
+      "class": "Normal",
+      "patient_id": "18",
+      "source_cell": "O60"
+    },
+    {
+      "file": "n060.tif",
+      "class": "Normal",
+      "patient_id": "18",
+      "source_cell": "O61"
+    },
+    {
+      "file": "n061.tif",
+      "class": "Normal",
+      "patient_id": "22",
+      "source_cell": "O62"
+    },
+    {
+      "file": "n062.tif",
+      "class": "Normal",
+      "patient_id": "22",
+      "source_cell": "O63"
+    },
+    {
+      "file": "n063.tif",
+      "class": "Normal",
+      "patient_id": "20",
+      "source_cell": "O64"
+    },
+    {
+      "file": "n064.tif",
+      "class": "Normal",
+      "patient_id": "21",
+      "source_cell": "O65"
+    },
+    {
+      "file": "n065.tif",
+      "class": "Normal",
+      "patient_id": "21",
+      "source_cell": "O66"
+    },
+    {
+      "file": "n066.tif",
+      "class": "Normal",
+      "patient_id": "21",
+      "source_cell": "O67"
+    },
+    {
+      "file": "n067.tif",
+      "class": "Normal",
+      "patient_id": "21",
+      "source_cell": "O68"
+    },
+    {
+      "file": "n068.tif",
+      "class": "Normal",
+      "patient_id": "21",
+      "source_cell": "O69"
+    },
+    {
+      "file": "n069.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O70"
+    },
+    {
+      "file": "n070.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O71"
+    },
+    {
+      "file": "n071.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O72"
+    },
+    {
+      "file": "n072.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O73"
+    },
+    {
+      "file": "n073.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O74"
+    },
+    {
+      "file": "n074.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O75"
+    },
+    {
+      "file": "n075.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O76"
+    },
+    {
+      "file": "n076.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O77"
+    },
+    {
+      "file": "n077.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O78"
+    },
+    {
+      "file": "n078.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O79"
+    },
+    {
+      "file": "n079.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O80"
+    },
+    {
+      "file": "n080.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O81"
+    },
+    {
+      "file": "n081.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O82"
+    },
+    {
+      "file": "n082.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O83"
+    },
+    {
+      "file": "n083.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O84"
+    },
+    {
+      "file": "n084.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O85"
+    },
+    {
+      "file": "n085.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O86"
+    },
+    {
+      "file": "n086.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O87"
+    },
+    {
+      "file": "n087.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O88"
+    },
+    {
+      "file": "n088.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O89"
+    },
+    {
+      "file": "n089.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O90"
+    },
+    {
+      "file": "n090.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O91"
+    },
+    {
+      "file": "n091.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O92"
+    },
+    {
+      "file": "n092.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O93"
+    },
+    {
+      "file": "n093.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O94"
+    },
+    {
+      "file": "n094.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O95"
+    },
+    {
+      "file": "n095.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O96"
+    },
+    {
+      "file": "n096.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O97"
+    },
+    {
+      "file": "n097.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O98"
+    },
+    {
+      "file": "n098.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O99"
+    },
+    {
+      "file": "n099.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O100"
+    },
+    {
+      "file": "n100.tif",
+      "class": "Normal",
+      "patient_id": null,
+      "source_cell": "O101"
+    }
+  ]
+}

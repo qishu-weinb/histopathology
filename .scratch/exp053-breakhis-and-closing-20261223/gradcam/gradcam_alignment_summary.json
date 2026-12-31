@@ -1,0 +1,37 @@
+{
+  "schema": "exp053-gradcam-alignment-v1",
+  "timestamp": "2026-12-23 12:59:13",
+  "n_bach_oof_quant_images": 40,
+  "figures": {
+    "png": ".scratch\\exp053-breakhis-and-closing-20261223\\gradcam\\gradcam_vs_teacher_053.png",
+    "pdf": ".scratch\\exp053-breakhis-and-closing-20261223\\gradcam\\gradcam_vs_teacher_053.pdf"
+  },
+  "quantitative_spatial_alignment_vs_teacher": {
+    "NoDistill_R": {
+      "mean_cosine": 0.7462,
+      "std_cosine": 0.1287,
+      "mean_pearson": -0.0578,
+      "std_pearson": 0.1577
+    },
+    "GlobalOnly_047": {
+      "mean_cosine": 0.7796,
+      "std_cosine": 0.0957,
+      "mean_pearson": -0.0368,
+      "std_pearson": 0.2041
+    },
+    "Ours_051A3": {
+      "mean_cosine": 0.7703,
+      "std_cosine": 0.0859,
+      "mean_pearson": -0.0526,
+      "std_pearson": 0.1755
+    }
+  },
+  "panel_samples": [
+    "BACH-Benign (b043.tif)",
+    "BACH-InSitu (is008.tif)",
+    "BACH-Invasive (iv034.tif)",
+    "BACH-Normal (n052.tif)",
+    "BreakHis-Benign 200X (B_A)",
+    "BreakHis-Malignant 200X (M_DC)"
+  ]
+}

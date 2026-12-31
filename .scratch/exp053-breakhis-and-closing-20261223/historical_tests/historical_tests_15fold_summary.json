@@ -1,0 +1,1472 @@
+{
+  "schema": "exp053-historical-tests-15fold-v1",
+  "timestamp": "2026-12-23 12:58:12",
+  "historical_scope_warning": "诚实口径声明：bach_test_80 与 bracs_test_326 在实验 048 及更早开发批次中曾被评估与报告，在实验 049–052 算法研发与超参选择期间物理封存未参与选模；本结果属固定划分历史对照口径，绝不表述为“从未开封测试集”。真正 100% 零接触外部确认盲测由实验 053-B BreakHis 承担。",
+  "n_bach_test": 80,
+  "n_bach_test_patient_clusters": 63,
+  "n_bracs_test": 326,
+  "n_bracs_test_wsi_clusters": 54,
+  "elapsed_sec": 313.44,
+  "bach_test_80": {
+    "NoDistill_R": {
+      "n": 80,
+      "acc": 0.8375,
+      "macro_f1": 0.8324791150878108,
+      "macro_auc": 0.9299999999999999,
+      "per_class_recall": [
+        0.6,
+        0.85,
+        0.95,
+        0.95
+      ],
+      "confusion_matrix": [
+        [
+          12,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          17,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          19,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          19
+        ]
+      ],
+      "cancer_to_benign": 0,
+      "cancer_to_nonmalignant": 3
+    },
+    "GlobalOnly_047": {
+      "n": 80,
+      "acc": 0.825,
+      "macro_f1": 0.8238247863247863,
+      "macro_auc": 0.955,
+      "per_class_recall": [
+        0.6,
+        0.9,
+        0.95,
+        0.85
+      ],
+      "confusion_matrix": [
+        [
+          12,
+          1,
+          1,
+          6
+        ],
+        [
+          0,
+          18,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          19,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          17
+        ]
+      ],
+      "cancer_to_benign": 1,
+      "cancer_to_nonmalignant": 3
+    },
+    "GlobalOnly_047A3": {
+      "n": 80,
+      "acc": 0.825,
+      "macro_f1": 0.8238247863247863,
+      "macro_auc": 0.9489583333333333,
+      "per_class_recall": [
+        0.6,
+        0.9,
+        0.95,
+        0.85
+      ],
+      "confusion_matrix": [
+        [
+          12,
+          1,
+          1,
+          6
+        ],
+        [
+          0,
+          18,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          19,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          17
+        ]
+      ],
+      "cancer_to_benign": 1,
+      "cancer_to_nonmalignant": 3
+    },
+    "LogitsKD": {
+      "n": 80,
+      "acc": 0.8,
+      "macro_f1": 0.8007131650263871,
+      "macro_auc": 0.920625,
+      "per_class_recall": [
+        0.6,
+        0.8,
+        0.95,
+        0.85
+      ],
+      "confusion_matrix": [
+        [
+          12,
+          0,
+          2,
+          6
+        ],
+        [
+          2,
+          16,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          19,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          17
+        ]
+      ],
+      "cancer_to_benign": 3,
+      "cancer_to_nonmalignant": 5
+    },
+    "RKD": {
+      "n": 80,
+      "acc": 0.875,
+      "macro_f1": 0.8769387236206458,
+      "macro_auc": 0.931875,
+      "per_class_recall": [
+        0.7,
+        0.9,
+        1.0,
+        0.9
+      ],
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          18,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          18
+        ]
+      ],
+      "cancer_to_benign": 0,
+      "cancer_to_nonmalignant": 2
+    },
+    "FitNets_Spatial": {
+      "n": 80,
+      "acc": 0.8,
+      "macro_f1": 0.8011499654631875,
+      "macro_auc": 0.9085416666666667,
+      "per_class_recall": [
+        0.6,
+        0.85,
+        0.95,
+        0.8
+      ],
+      "confusion_matrix": [
+        [
+          12,
+          0,
+          2,
+          6
+        ],
+        [
+          1,
+          17,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          19,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          16
+        ]
+      ],
+      "cancer_to_benign": 2,
+      "cancer_to_nonmalignant": 4
+    },
+    "Spatial_050U": {
+      "n": 80,
+      "acc": 0.8375,
+      "macro_f1": 0.8381967333186846,
+      "macro_auc": 0.9520833333333333,
+      "per_class_recall": [
+        0.65,
+        0.85,
+        1.0,
+        0.85
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          0,
+          1,
+          6
+        ],
+        [
+          1,
+          17,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          17
+        ]
+      ],
+      "cancer_to_benign": 1,
+      "cancer_to_nonmalignant": 3
+    },
+    "Ours_051A3": {
+      "n": 80,
+      "acc": 0.825,
+      "macro_f1": 0.8265029821512493,
+      "macro_auc": 0.9404166666666667,
+      "per_class_recall": [
+        0.65,
+        0.85,
+        1.0,
+        0.8
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          0,
+          1,
+          6
+        ],
+        [
+          1,
+          17,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          16
+        ]
+      ],
+      "cancer_to_benign": 1,
+      "cancer_to_nonmalignant": 3
+    },
+    "DualHead_051B1": {
+      "n": 80,
+      "acc": 0.8375,
+      "macro_f1": 0.8353499761108456,
+      "macro_auc": 0.9487500000000001,
+      "per_class_recall": [
+        0.6,
+        0.9,
+        0.95,
+        0.9
+      ],
+      "confusion_matrix": [
+        [
+          12,
+          1,
+          1,
+          6
+        ],
+        [
+          0,
+          18,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          19,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          18
+        ]
+      ],
+      "cancer_to_benign": 1,
+      "cancer_to_nonmalignant": 3
+    },
+    "DualHead_051B1__HeadBRACS": {
+      "n": 80,
+      "acc": 0.825,
+      "macro_f1": 0.8238247863247863,
+      "macro_auc": 0.9508333333333332,
+      "per_class_recall": [
+        0.6,
+        0.9,
+        0.95,
+        0.85
+      ],
+      "confusion_matrix": [
+        [
+          12,
+          1,
+          1,
+          6
+        ],
+        [
+          0,
+          18,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          19,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          17
+        ]
+      ],
+      "cancer_to_benign": 1,
+      "cancer_to_nonmalignant": 3
+    },
+    "Midnight_12k_Teacher": {
+      "n": 80,
+      "acc": 0.8875,
+      "macro_f1": 0.8846869723225919,
+      "macro_auc": 0.954375,
+      "per_class_recall": [
+        0.65,
+        0.9,
+        1.0,
+        1.0
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          0,
+          1,
+          6
+        ],
+        [
+          1,
+          18,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          20
+        ]
+      ],
+      "cancer_to_benign": 1,
+      "cancer_to_nonmalignant": 2
+    }
+  },
+  "bracs_test_326": {
+    "NoDistill_R": {
+      "n": 326,
+      "acc": 0.6104294478527608,
+      "macro_f1": 0.5285451682075546,
+      "macro_auc": 0.8548501267033423,
+      "per_class_recall": [
+        0.0,
+        0.8,
+        0.6790123456790124,
+        0.9382716049382716
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          15,
+          6,
+          58
+        ],
+        [
+          0,
+          68,
+          3,
+          14
+        ],
+        [
+          0,
+          16,
+          55,
+          10
+        ],
+        [
+          0,
+          5,
+          0,
+          76
+        ]
+      ],
+      "cancer_to_benign": 0,
+      "cancer_to_nonmalignant": 24
+    },
+    "GlobalOnly_047": {
+      "n": 326,
+      "acc": 0.6809815950920245,
+      "macro_f1": 0.6008333333333333,
+      "macro_auc": 0.9020155611078206,
+      "per_class_recall": [
+        0.06329113924050633,
+        0.9529411764705882,
+        0.7407407407407407,
+        0.9382716049382716
+      ],
+      "confusion_matrix": [
+        [
+          5,
+          12,
+          20,
+          42
+        ],
+        [
+          0,
+          81,
+          4,
+          0
+        ],
+        [
+          0,
+          20,
+          60,
+          1
+        ],
+        [
+          0,
+          2,
+          3,
+          76
+        ]
+      ],
+      "cancer_to_benign": 0,
+      "cancer_to_nonmalignant": 1
+    },
+    "GlobalOnly_047A3": {
+      "n": 326,
+      "acc": 0.6687116564417178,
+      "macro_f1": 0.5884165708300959,
+      "macro_auc": 0.9022542527851021,
+      "per_class_recall": [
+        0.05063291139240506,
+        0.8941176470588236,
+        0.8024691358024691,
+        0.9012345679012346
+      ],
+      "confusion_matrix": [
+        [
+          4,
+          8,
+          25,
+          42
+        ],
+        [
+          0,
+          76,
+          7,
+          2
+        ],
+        [
+          0,
+          16,
+          65,
+          0
+        ],
+        [
+          0,
+          1,
+          7,
+          73
+        ]
+      ],
+      "cancer_to_benign": 0,
+      "cancer_to_nonmalignant": 2
+    },
+    "LogitsKD": {
+      "n": 326,
+      "acc": 0.7760736196319018,
+      "macro_f1": 0.7684328489073015,
+      "macro_auc": 0.9219928041109204,
+      "per_class_recall": [
+        0.5063291139240507,
+        0.8470588235294118,
+        0.8641975308641975,
+        0.8765432098765432
+      ],
+      "confusion_matrix": [
+        [
+          40,
+          3,
+          10,
+          26
+        ],
+        [
+          9,
+          72,
+          2,
+          2
+        ],
+        [
+          5,
+          1,
+          70,
+          5
+        ],
+        [
+          4,
+          1,
+          5,
+          71
+        ]
+      ],
+      "cancer_to_benign": 14,
+      "cancer_to_nonmalignant": 21
+    },
+    "RKD": {
+      "n": 326,
+      "acc": 0.6840490797546013,
+      "macro_f1": 0.5948673860083662,
+      "macro_auc": 0.9145323066211235,
+      "per_class_recall": [
+        0.02531645569620253,
+        0.9294117647058824,
+        0.8641975308641975,
+        0.8888888888888888
+      ],
+      "confusion_matrix": [
+        [
+          2,
+          6,
+          26,
+          45
+        ],
+        [
+          0,
+          79,
+          4,
+          2
+        ],
+        [
+          0,
+          10,
+          70,
+          1
+        ],
+        [
+          0,
+          1,
+          8,
+          72
+        ]
+      ],
+      "cancer_to_benign": 0,
+      "cancer_to_nonmalignant": 3
+    },
+    "FitNets_Spatial": {
+      "n": 326,
+      "acc": 0.6319018404907976,
+      "macro_f1": 0.5488416464706722,
+      "macro_auc": 0.8903887614784977,
+      "per_class_recall": [
+        0.02531645569620253,
+        0.9411764705882353,
+        0.8148148148148148,
+        0.7160493827160493
+      ],
+      "confusion_matrix": [
+        [
+          2,
+          10,
+          36,
+          31
+        ],
+        [
+          0,
+          80,
+          5,
+          0
+        ],
+        [
+          0,
+          15,
+          66,
+          0
+        ],
+        [
+          0,
+          3,
+          20,
+          58
+        ]
+      ],
+      "cancer_to_benign": 0,
+      "cancer_to_nonmalignant": 0
+    },
+    "Spatial_050U": {
+      "n": 326,
+      "acc": 0.6748466257668712,
+      "macro_f1": 0.5796437311256899,
+      "macro_auc": 0.899792183562541,
+      "per_class_recall": [
+        0.012658227848101266,
+        0.9647058823529412,
+        0.8148148148148148,
+        0.8765432098765432
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          11,
+          26,
+          41
+        ],
+        [
+          0,
+          82,
+          2,
+          1
+        ],
+        [
+          0,
+          15,
+          66,
+          0
+        ],
+        [
+          0,
+          5,
+          5,
+          71
+        ]
+      ],
+      "cancer_to_benign": 0,
+      "cancer_to_nonmalignant": 1
+    },
+    "Ours_051A3": {
+      "n": 326,
+      "acc": 0.6717791411042945,
+      "macro_f1": 0.5839838679173492,
+      "macro_auc": 0.8994764268734177,
+      "per_class_recall": [
+        0.02531645569620253,
+        0.9176470588235294,
+        0.8518518518518519,
+        0.8641975308641975
+      ],
+      "confusion_matrix": [
+        [
+          2,
+          7,
+          28,
+          42
+        ],
+        [
+          0,
+          78,
+          4,
+          3
+        ],
+        [
+          0,
+          11,
+          69,
+          1
+        ],
+        [
+          0,
+          1,
+          10,
+          70
+        ]
+      ],
+      "cancer_to_benign": 0,
+      "cancer_to_nonmalignant": 4
+    },
+    "DualHead_051B1": {
+      "n": 326,
+      "acc": 0.8098159509202454,
+      "macro_f1": 0.8059885990425742,
+      "macro_auc": 0.9457602245244384,
+      "per_class_recall": [
+        0.569620253164557,
+        0.8470588235294118,
+        0.8888888888888888,
+        0.9259259259259259
+      ],
+      "confusion_matrix": [
+        [
+          45,
+          1,
+          3,
+          30
+        ],
+        [
+          12,
+          72,
+          0,
+          1
+        ],
+        [
+          3,
+          6,
+          72,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          75
+        ]
+      ],
+      "cancer_to_benign": 15,
+      "cancer_to_nonmalignant": 16
+    },
+    "DualHead_051B1__HeadBRACS": {
+      "n": 326,
+      "acc": 0.803680981595092,
+      "macro_f1": 0.8011908478215758,
+      "macro_auc": 0.9483056918151275,
+      "per_class_recall": [
+        0.5822784810126582,
+        0.8235294117647058,
+        0.9012345679012346,
+        0.9012345679012346
+      ],
+      "confusion_matrix": [
+        [
+          46,
+          1,
+          4,
+          28
+        ],
+        [
+          14,
+          70,
+          0,
+          1
+        ],
+        [
+          3,
+          5,
+          73,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          73
+        ]
+      ],
+      "cancer_to_benign": 17,
+      "cancer_to_nonmalignant": 18
+    },
+    "Midnight_12k_Teacher": {
+      "n": 326,
+      "acc": 0.7576687116564417,
+      "macro_f1": 0.7569475034357813,
+      "macro_auc": 0.9340150997187912,
+      "per_class_recall": [
+        0.5822784810126582,
+        0.8470588235294118,
+        0.7407407407407407,
+        0.8518518518518519
+      ],
+      "confusion_matrix": [
+        [
+          46,
+          6,
+          0,
+          27
+        ],
+        [
+          11,
+          72,
+          0,
+          2
+        ],
+        [
+          5,
+          16,
+          60,
+          0
+        ],
+        [
+          12,
+          0,
+          0,
+          69
+        ]
+      ],
+      "cancer_to_benign": 16,
+      "cancer_to_nonmalignant": 18
+    }
+  },
+  "paired_tests": {
+    "bach_test_80": {
+      "Ours_051A3_vs_NoDistill_R": {
+        "patient_cluster_bootstrap": {
+          "n_samples": 80,
+          "n_clusters": 63,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.832479,
+          "mean_f1_b": 0.826503,
+          "point_diff_b_minus_a": -0.005976,
+          "cluster_ci_95": [
+            -0.067527,
+            0.082844
+          ],
+          "p_one_sided_b_le_a": 0.5137,
+          "p_two_sided": 0.974
+        },
+        "mcnemar": {
+          "n": 80,
+          "n_both_correct": 62,
+          "n_both_wrong": 9,
+          "n_a_only_correct": 5,
+          "n_b_only_correct": 4,
+          "net_b_minus_a": -1,
+          "p_value": 1.0
+        }
+      },
+      "Ours_051A3_vs_GlobalOnly_047": {
+        "patient_cluster_bootstrap": {
+          "n_samples": 80,
+          "n_clusters": 63,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.823825,
+          "mean_f1_b": 0.826503,
+          "point_diff_b_minus_a": 0.002678,
+          "cluster_ci_95": [
+            -0.053512,
+            0.058495
+          ],
+          "p_one_sided_b_le_a": 0.4689,
+          "p_two_sided": 0.9378
+        },
+        "mcnemar": {
+          "n": 80,
+          "n_both_correct": 64,
+          "n_both_wrong": 12,
+          "n_a_only_correct": 2,
+          "n_b_only_correct": 2,
+          "net_b_minus_a": 0,
+          "p_value": 1.0
+        }
+      },
+      "Ours_051A3_vs_GlobalOnly_047A3": {
+        "patient_cluster_bootstrap": {
+          "n_samples": 80,
+          "n_clusters": 63,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.823825,
+          "mean_f1_b": 0.826503,
+          "point_diff_b_minus_a": 0.002678,
+          "cluster_ci_95": [
+            -0.053512,
+            0.058495
+          ],
+          "p_one_sided_b_le_a": 0.4689,
+          "p_two_sided": 0.9378
+        },
+        "mcnemar": {
+          "n": 80,
+          "n_both_correct": 64,
+          "n_both_wrong": 12,
+          "n_a_only_correct": 2,
+          "n_b_only_correct": 2,
+          "net_b_minus_a": 0,
+          "p_value": 1.0
+        }
+      },
+      "Ours_051A3_vs_Spatial_050U": {
+        "patient_cluster_bootstrap": {
+          "n_samples": 80,
+          "n_clusters": 63,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.838197,
+          "mean_f1_b": 0.826503,
+          "point_diff_b_minus_a": -0.011694,
+          "cluster_ci_95": [
+            -0.024072,
+            0.0
+          ],
+          "p_one_sided_b_le_a": 1.0,
+          "p_two_sided": 0.7192
+        },
+        "mcnemar": {
+          "n": 80,
+          "n_both_correct": 66,
+          "n_both_wrong": 13,
+          "n_a_only_correct": 1,
+          "n_b_only_correct": 0,
+          "net_b_minus_a": -1,
+          "p_value": 1.0
+        }
+      },
+      "Ours_051A3_vs_FitNets_Spatial": {
+        "patient_cluster_bootstrap": {
+          "n_samples": 80,
+          "n_clusters": 63,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.80115,
+          "mean_f1_b": 0.826503,
+          "point_diff_b_minus_a": 0.025353,
+          "cluster_ci_95": [
+            -0.024113,
+            0.094375
+          ],
+          "p_one_sided_b_le_a": 0.2296,
+          "p_two_sided": 0.4592
+        },
+        "mcnemar": {
+          "n": 80,
+          "n_both_correct": 63,
+          "n_both_wrong": 13,
+          "n_a_only_correct": 1,
+          "n_b_only_correct": 3,
+          "net_b_minus_a": 2,
+          "p_value": 0.625
+        }
+      },
+      "Ours_051A3_vs_RKD": {
+        "patient_cluster_bootstrap": {
+          "n_samples": 80,
+          "n_clusters": 63,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.876939,
+          "mean_f1_b": 0.826503,
+          "point_diff_b_minus_a": -0.050436,
+          "cluster_ci_95": [
+            -0.095864,
+            -0.012815
+          ],
+          "p_one_sided_b_le_a": 1.0,
+          "p_two_sided": 0.0332
+        },
+        "mcnemar": {
+          "n": 80,
+          "n_both_correct": 66,
+          "n_both_wrong": 10,
+          "n_a_only_correct": 4,
+          "n_b_only_correct": 0,
+          "net_b_minus_a": -4,
+          "p_value": 0.125
+        }
+      },
+      "Ours_051A3_vs_LogitsKD": {
+        "patient_cluster_bootstrap": {
+          "n_samples": 80,
+          "n_clusters": 63,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.800713,
+          "mean_f1_b": 0.826503,
+          "point_diff_b_minus_a": 0.02579,
+          "cluster_ci_95": [
+            -0.023966,
+            0.103176
+          ],
+          "p_one_sided_b_le_a": 0.1723,
+          "p_two_sided": 0.3446
+        },
+        "mcnemar": {
+          "n": 80,
+          "n_both_correct": 61,
+          "n_both_wrong": 11,
+          "n_a_only_correct": 3,
+          "n_b_only_correct": 5,
+          "net_b_minus_a": 2,
+          "p_value": 0.7265625
+        }
+      },
+      "DualHead_051B1_vs_NoDistill_R": {
+        "patient_cluster_bootstrap": {
+          "n_samples": 80,
+          "n_clusters": 63,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.832479,
+          "mean_f1_b": 0.83535,
+          "point_diff_b_minus_a": 0.002871,
+          "cluster_ci_95": [
+            -0.075368,
+            0.088198
+          ],
+          "p_one_sided_b_le_a": 0.4507,
+          "p_two_sided": 0.9014
+        },
+        "mcnemar": {
+          "n": 80,
+          "n_both_correct": 63,
+          "n_both_wrong": 9,
+          "n_a_only_correct": 4,
+          "n_b_only_correct": 4,
+          "net_b_minus_a": 0,
+          "p_value": 1.0
+        }
+      },
+      "DualHead_051B1_vs_GlobalOnly_047": {
+        "patient_cluster_bootstrap": {
+          "n_samples": 80,
+          "n_clusters": 63,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.823825,
+          "mean_f1_b": 0.83535,
+          "point_diff_b_minus_a": 0.011525,
+          "cluster_ci_95": [
+            -0.044754,
+            0.043492
+          ],
+          "p_one_sided_b_le_a": 0.4604,
+          "p_two_sided": 0.9208
+        },
+        "mcnemar": {
+          "n": 80,
+          "n_both_correct": 65,
+          "n_both_wrong": 12,
+          "n_a_only_correct": 1,
+          "n_b_only_correct": 2,
+          "net_b_minus_a": 1,
+          "p_value": 1.0
+        }
+      },
+      "DualHead_051B1_vs_Ours_051A3": {
+        "patient_cluster_bootstrap": {
+          "n_samples": 80,
+          "n_clusters": 63,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.826503,
+          "mean_f1_b": 0.83535,
+          "point_diff_b_minus_a": 0.008847,
+          "cluster_ci_95": [
+            -0.060219,
+            0.055831
+          ],
+          "p_one_sided_b_le_a": 0.42,
+          "p_two_sided": 0.84
+        },
+        "mcnemar": {
+          "n": 80,
+          "n_both_correct": 64,
+          "n_both_wrong": 11,
+          "n_a_only_correct": 2,
+          "n_b_only_correct": 3,
+          "net_b_minus_a": 1,
+          "p_value": 1.0
+        }
+      },
+      "DualHead_051B1__HeadBRACS_vs_Ours_051A3": {
+        "patient_cluster_bootstrap": {
+          "n_samples": 80,
+          "n_clusters": 63,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.826503,
+          "mean_f1_b": 0.823825,
+          "point_diff_b_minus_a": -0.002678,
+          "cluster_ci_95": [
+            -0.062484,
+            0.039458
+          ],
+          "p_one_sided_b_le_a": 0.5614,
+          "p_two_sided": 0.9114
+        },
+        "mcnemar": {
+          "n": 80,
+          "n_both_correct": 64,
+          "n_both_wrong": 12,
+          "n_a_only_correct": 2,
+          "n_b_only_correct": 2,
+          "net_b_minus_a": 0,
+          "p_value": 1.0
+        }
+      }
+    },
+    "bracs_test_326": {
+      "Ours_051A3_vs_NoDistill_R": {
+        "wsi_cluster_bootstrap": {
+          "n_samples": 326,
+          "n_clusters": 54,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.528545,
+          "mean_f1_b": 0.583984,
+          "point_diff_b_minus_a": 0.055439,
+          "cluster_ci_95": [
+            -0.017345,
+            0.139892
+          ],
+          "p_one_sided_b_le_a": 0.0752,
+          "p_two_sided": 0.1504
+        },
+        "mcnemar": {
+          "n": 326,
+          "n_both_correct": 185,
+          "n_both_wrong": 93,
+          "n_a_only_correct": 14,
+          "n_b_only_correct": 34,
+          "net_b_minus_a": 20,
+          "p_value": 0.005515201485501109
+        }
+      },
+      "Ours_051A3_vs_GlobalOnly_047": {
+        "wsi_cluster_bootstrap": {
+          "n_samples": 326,
+          "n_clusters": 54,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.600833,
+          "mean_f1_b": 0.583984,
+          "point_diff_b_minus_a": -0.016849,
+          "cluster_ci_95": [
+            -0.063524,
+            0.027632
+          ],
+          "p_one_sided_b_le_a": 0.7667,
+          "p_two_sided": 0.4666
+        },
+        "mcnemar": {
+          "n": 326,
+          "n_both_correct": 208,
+          "n_both_wrong": 93,
+          "n_a_only_correct": 14,
+          "n_b_only_correct": 11,
+          "net_b_minus_a": -3,
+          "p_value": 0.6900379657745361
+        }
+      },
+      "Ours_051A3_vs_GlobalOnly_047A3": {
+        "wsi_cluster_bootstrap": {
+          "n_samples": 326,
+          "n_clusters": 54,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.588417,
+          "mean_f1_b": 0.583984,
+          "point_diff_b_minus_a": -0.004433,
+          "cluster_ci_95": [
+            -0.03785,
+            0.027543
+          ],
+          "p_one_sided_b_le_a": 0.5979,
+          "p_two_sided": 0.8042
+        },
+        "mcnemar": {
+          "n": 326,
+          "n_both_correct": 209,
+          "n_both_wrong": 98,
+          "n_a_only_correct": 9,
+          "n_b_only_correct": 10,
+          "net_b_minus_a": 1,
+          "p_value": 1.0
+        }
+      },
+      "Ours_051A3_vs_Spatial_050U": {
+        "wsi_cluster_bootstrap": {
+          "n_samples": 326,
+          "n_clusters": 54,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.579644,
+          "mean_f1_b": 0.583984,
+          "point_diff_b_minus_a": 0.00434,
+          "cluster_ci_95": [
+            -0.020635,
+            0.033118
+          ],
+          "p_one_sided_b_le_a": 0.3831,
+          "p_two_sided": 0.7662
+        },
+        "mcnemar": {
+          "n": 326,
+          "n_both_correct": 212,
+          "n_both_wrong": 99,
+          "n_a_only_correct": 8,
+          "n_b_only_correct": 7,
+          "net_b_minus_a": -1,
+          "p_value": 1.0
+        }
+      },
+      "Ours_051A3_vs_FitNets_Spatial": {
+        "wsi_cluster_bootstrap": {
+          "n_samples": 326,
+          "n_clusters": 54,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.548842,
+          "mean_f1_b": 0.583984,
+          "point_diff_b_minus_a": 0.035142,
+          "cluster_ci_95": [
+            -0.001096,
+            0.069057
+          ],
+          "p_one_sided_b_le_a": 0.0283,
+          "p_two_sided": 0.0566
+        },
+        "mcnemar": {
+          "n": 326,
+          "n_both_correct": 199,
+          "n_both_wrong": 100,
+          "n_a_only_correct": 7,
+          "n_b_only_correct": 20,
+          "net_b_minus_a": 13,
+          "p_value": 0.0191572904586792
+        }
+      },
+      "Ours_051A3_vs_RKD": {
+        "wsi_cluster_bootstrap": {
+          "n_samples": 326,
+          "n_clusters": 54,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.594867,
+          "mean_f1_b": 0.583984,
+          "point_diff_b_minus_a": -0.010884,
+          "cluster_ci_95": [
+            -0.031301,
+            0.011671
+          ],
+          "p_one_sided_b_le_a": 0.844,
+          "p_two_sided": 0.3122
+        },
+        "mcnemar": {
+          "n": 326,
+          "n_both_correct": 212,
+          "n_both_wrong": 96,
+          "n_a_only_correct": 11,
+          "n_b_only_correct": 7,
+          "net_b_minus_a": -4,
+          "p_value": 0.480682373046875
+        }
+      },
+      "Ours_051A3_vs_LogitsKD": {
+        "wsi_cluster_bootstrap": {
+          "n_samples": 326,
+          "n_clusters": 54,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.768433,
+          "mean_f1_b": 0.583984,
+          "point_diff_b_minus_a": -0.184449,
+          "cluster_ci_95": [
+            -0.251611,
+            -0.112656
+          ],
+          "p_one_sided_b_le_a": 1.0,
+          "p_two_sided": 0.0
+        },
+        "mcnemar": {
+          "n": 326,
+          "n_both_correct": 199,
+          "n_both_wrong": 53,
+          "n_a_only_correct": 54,
+          "n_b_only_correct": 20,
+          "net_b_minus_a": -34,
+          "p_value": 9.612986582365393e-05
+        }
+      },
+      "DualHead_051B1_vs_NoDistill_R": {
+        "wsi_cluster_bootstrap": {
+          "n_samples": 326,
+          "n_clusters": 54,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.528545,
+          "mean_f1_b": 0.805989,
+          "point_diff_b_minus_a": 0.277443,
+          "cluster_ci_95": [
+            0.210214,
+            0.354215
+          ],
+          "p_one_sided_b_le_a": 0.0,
+          "p_two_sided": 0.0
+        },
+        "mcnemar": {
+          "n": 326,
+          "n_both_correct": 187,
+          "n_both_wrong": 50,
+          "n_a_only_correct": 12,
+          "n_b_only_correct": 77,
+          "net_b_minus_a": 65,
+          "p_value": 9.03747673906413e-13
+        }
+      },
+      "DualHead_051B1_vs_GlobalOnly_047": {
+        "wsi_cluster_bootstrap": {
+          "n_samples": 326,
+          "n_clusters": 54,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.600833,
+          "mean_f1_b": 0.805989,
+          "point_diff_b_minus_a": 0.205155,
+          "cluster_ci_95": [
+            0.128276,
+            0.284843
+          ],
+          "p_one_sided_b_le_a": 0.0,
+          "p_two_sided": 0.0
+        },
+        "mcnemar": {
+          "n": 326,
+          "n_both_correct": 205,
+          "n_both_wrong": 45,
+          "n_a_only_correct": 17,
+          "n_b_only_correct": 59,
+          "net_b_minus_a": 42,
+          "p_value": 1.3968718113140024e-06
+        }
+      },
+      "DualHead_051B1_vs_Ours_051A3": {
+        "wsi_cluster_bootstrap": {
+          "n_samples": 326,
+          "n_clusters": 54,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.583984,
+          "mean_f1_b": 0.805989,
+          "point_diff_b_minus_a": 0.222005,
+          "cluster_ci_95": [
+            0.145345,
+            0.299017
+          ],
+          "p_one_sided_b_le_a": 0.0,
+          "p_two_sided": 0.0
+        },
+        "mcnemar": {
+          "n": 326,
+          "n_both_correct": 205,
+          "n_both_wrong": 48,
+          "n_a_only_correct": 14,
+          "n_b_only_correct": 59,
+          "net_b_minus_a": 45,
+          "p_value": 1.0136448982171495e-07
+        }
+      },
+      "DualHead_051B1__HeadBRACS_vs_Ours_051A3": {
+        "wsi_cluster_bootstrap": {
+          "n_samples": 326,
+          "n_clusters": 54,
+          "n_repeats": 1,
+          "n_boot": 10000,
+          "mean_f1_a": 0.583984,
+          "mean_f1_b": 0.801191,
+          "point_diff_b_minus_a": 0.217207,
+          "cluster_ci_95": [
+            0.139526,
+            0.294242
+          ],
+          "p_one_sided_b_le_a": 0.0,
+          "p_two_sided": 0.0
+        },
+        "mcnemar": {
+          "n": 326,
+          "n_both_correct": 202,
+          "n_both_wrong": 47,
+          "n_a_only_correct": 17,
+          "n_b_only_correct": 60,
+          "net_b_minus_a": 43,
+          "p_value": 8.909847968334874e-07
+        }
+      }
+    }
+  }
+}
